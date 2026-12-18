@@ -1,4 +1,41 @@
 # To-Do List App
+Project Description
+
+This is a To-Do List application developed using Flutter. It helps users organize and manage daily tasks through a simple and user-friendly interface.
+
+Main Features
+
+Add new tasks with a title and optional description.
+
+View all tasks on the home screen.
+
+View task details on a separate screen.
+
+Mark tasks as completed.
+
+Edit existing tasks.
+
+Delete tasks with an Undo option to restore accidentally deleted tasks.
+
+Technologies Used
+
+Flutter: For building the application.
+
+Dart: Main programming language.
+
+Riverpod: For state management.
+
+GoRouter: For navigation between screens.
+
+SQLite: For local task data storage.
+
+AI Usage and Justification
+
+AI (ChatGPT) was used as a development assistant throughout this project. It helped me understand Flutter concepts, organize the project structure, explain code and individual files, troubleshoot programming errors, and improve application functionality, including the Undo feature.
+
+I used AI because it helped me understand unfamiliar concepts, solve development problems, and learn better programming practices. I reviewed and worked with the suggested solutions to improve my understanding of the application.
+
+The project was developed as a learning exercise to improve my Flutter and Dart programming skills.
 
 A Flutter To-Do List application built with **GoRouter** for navigation and **Riverpod** for state management.
 
